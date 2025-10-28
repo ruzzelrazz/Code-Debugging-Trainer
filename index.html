@@ -1,14 +1,45 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Debugging Trainer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>Code Debugging Trainer</h1>
+        <div class="progress-container">
+            <span>Level: <span id="level">1</span></span>
+            <span>Score: <span id="score">0</span></span>
+        </div>
+    </header>
+
+    <main>
+        <div class="challenge-container">
+            <h2 id="challenge-title">Challenge #1: Fix the Syntax Error</h2>
+            <p id="challenge-description">The code below is supposed to log "Hello World" to the console, but it has a syntax error. Can you fix it?</p>
+            <div class="code-editor-container">
+                <textarea id="code-editor" spellcheck="false"></textarea>
+            </div>
+            <button id="run-btn">Run Code</button>
+            <button id="reset-btn">Reset Progress</button>
+        </div>
+
+        <div class="results-container">
+            <h3>Output</h3>
+            <pre id="output"></pre>
+        </div>
+    </main>
+
+    <footer>
+        <p>Created by Ruzzelrazz</p>
+    </footer>
+
+    <script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="main.js"></script>
 </body>
 </html>
